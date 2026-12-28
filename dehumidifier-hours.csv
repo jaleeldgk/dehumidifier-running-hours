@@ -1,0 +1,560 @@
+energy_star_id,brand,model,type,pints_per_day,liters_per_kwh,listed_kwh_per_year,running_kw,implied_hours_per_year
+4005599,ABESTORM,Guardian SN55S,Portable Dehumidifier,36.33,2.08,379.0,0.344,1101
+4711194,Aeocky,CS25YA8N7F3(HUMMIGO-25US),Portable Dehumidifier,24.68,1.85,287.0,0.263,1092
+4576900,Aeocky,LEO PRO-RCS50(Y)-N4-3(B)-25,Portable Dehumidifier,44.94,2.21,438.0,0.401,1093
+4008610,Aeocky,LEO-RCS25(Y)-N4-3,Portable Dehumidifier,22.5,1.75,287.0,0.253,1133
+3998085,Aeocky,LEO-RCS25(Y)-N4-3(B)-25,Portable Dehumidifier,24.5,1.87,286.0,0.258,1108
+4481293,Aeocky,LEO-RCS32(Y)-N4-3(B),Portable Dehumidifier,32.0,2.09,336.0,0.302,1113
+4481294,Aeocky,RHEA PRO-RCS50(Y)-N4-3-25,Portable Dehumidifier,44.34,2.21,432.0,0.395,1093
+3994318,Aeocky,RHEA-RCS25(Y)-N4-3-25,Portable Dehumidifier,24.5,1.86,285.0,0.26,1098
+3994316,Aeocky,RHEA-RCS32(Y)-N4-3,Portable Dehumidifier,32.0,2.09,339.0,0.302,1123
+4731314,Aeocky,RHEA-RCS35(Y)-N4-3,Portable Dehumidifier,35.0,2.08,372.0,0.332,1122
+4005876,AERIC,AERD501P,Portable Dehumidifier,49.32,2.1,502.0,0.463,1085
+4005873,AERIC,AERD501PF,Portable Dehumidifier,49.32,2.1,502.0,0.463,1085
+4655014,Aeroid,TDP070-G100,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4654994,Aeroid,TDP070-G200,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4655054,Aeroid,TDP070-W100,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4655034,Aeroid,TDP070-W200,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4572924,AeroNova,ADC018,Portable Dehumidifier,24.5,2.05,257.0,0.236,1091
+4572923,AeroNova,DH-YS018US25-A00,Portable Dehumidifier,24.5,2.05,257.0,0.236,1091
+4512556,AirCyan,GF20C-20RW,Portable Dehumidifier,16.3,1.79,196.0,0.179,1092
+4576724,Airecoler,Atlas T70,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4576725,Airecoler,Atlas TP70,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4676614,Airecoler,Sailing P120A,Portable Dehumidifier,38.0,2.01,374.0,0.373,1004
+4622174,Airecoler,Sailing P155,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4622194,Airecoler,Sailing P155A,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4676594,Airecoler,Sailing S120A,Portable Dehumidifier,38.0,2.01,374.0,0.373,1004
+4622154,Airecoler,Sailing S155,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4653214,Airecoler,Sailing S155A,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4576726,Airecoler,Stellar S10,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4576728,Airecoler,Stellar S10H,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4576727,Airecoler,Stellar SP10,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4576729,Airecoler,Stellar SP10H,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4687494,Airzentti,ACD070P-NG100,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4687514,Airzentti,ACD070P-NG200,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4687454,Airzentti,ACD070P-PG100,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4687474,Airzentti,ACD070P-PG200,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4511313,Airzentti,ACD155P-PG100,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4511314,Airzentti,ACD155P-PG100(B),Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4687414,Airzentti,ACDOSOP-NG100,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4687434,Airzentti,ACDOSOP-NG200,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4687374,Airzentti,ACDOSOP-PG100,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4687394,Airzentti,ACDOSOP-PG200,Portable Dehumidifier,24.0,1.75,285.0,0.27,1054
+4529039,ALORAIR,Helios D35,Portable Dehumidifier,24.0,1.95,274.0,0.243,1130
+4732574,ALORAIR,Sentinel HD35PS,Portable Dehumidifier,23.0,1.83,268.0,0.248,1082
+4005597,ALORAIR,Sentinel HD55S,Portable Dehumidifier,36.33,2.08,379.0,0.344,1101
+3998546,ALORAIR,Sentinel Pro35X,Portable Dehumidifier,21.27,1.9,242.0,0.221,1097
+4690854,Amana,AMND501BW,Portable Dehumidifier,49.43,2.01,520.0,0.485,1073
+4690834,Amana,AMND501PBW,Portable Dehumidifier,49.43,2.01,520.0,0.485,1073
+4586609,Amazon Basics,B0GR2L3R49,Portable Dehumidifier,36.71,2.01,388.0,0.36,1078
+4586611,Amazon Basics,B0GR2TN8YX,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4586610,Amazon Basics,B0GR2TS1X4,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4612234,ANDTE,PD50K,Portable Dehumidifier,15.5,1.75,193.0,0.175,1106
+4612214,ANDTE,PD80K,Portable Dehumidifier,23.0,1.75,265.0,0.259,1023
+4510066,Aprilaire,E080,Whole-home Dehumidifier,65.0,2.35,632.0,0.545,1159
+4510067,Aprilaire,E100,Whole-home Dehumidifier,85.0,2.35,821.0,0.713,1152
+4510068,Aprilaire,E130,Whole-home Dehumidifier,105.0,2.35,926.0,0.881,1052
+4431338,Arecovas,AR-DF001,Portable Dehumidifier,16.0,1.79,193.0,0.176,1096
+4586643,Arecovas,AR-DF002,Portable Dehumidifier,23.0,1.75,274.0,0.259,1058
+4586595,Arecovas,AR-DF005,Portable Dehumidifier,32.0,2.15,338.0,0.293,1152
+4586594,Arecovas,AR-DF006,Portable Dehumidifier,24.5,1.88,285.0,0.257,1110
+3998547,ARGENDON,Sandidry Pro35C,Portable Dehumidifier,21.27,1.9,242.0,0.221,1097
+4437437,ASAHWO,PD22SA,Portable Dehumidifier,12.22,1.88,140.0,0.128,1093
+4480890,AUX,ADT22V1,Portable Dehumidifier,22.91,1.7,268.0,0.266,1009
+4480891,AUX,ADT35V1,Portable Dehumidifier,36.9,2.01,369.0,0.362,1020
+4480889,AUX,ADT50V1,Portable Dehumidifier,49.67,2.01,504.0,0.487,1035
+4618354,AVAHUM,AM150P,Portable Dehumidifier,49.8,2.01,511.0,0.488,1046
+4520244,AVAHUM,AM160,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4520245,AVAHUM,AM160P,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4572840,Avylo,ADC018,Portable Dehumidifier,24.5,2.05,257.0,0.236,1091
+4572839,Avylo,DH-YS018US25-A00,Portable Dehumidifier,24.5,2.05,257.0,0.236,1091
+4005598,BASEAIRE,AirWerx 55S,Portable Dehumidifier,36.33,2.08,379.0,0.344,1101
+4689254,BEHOME,PD21MB-20,Portable Dehumidifier,16.0,1.85,182.0,0.17,1068
+4512766,BLACK+DECKER,BDM22WCDA,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4512765,BLACK+DECKER,BDM36WCDA,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4512764,BLACK+DECKER,BDM50PWCDA,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4512763,BLACK+DECKER,BDM50WCDA,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4046701,BLACK+DECKER,BDT08TW,Portable Dehumidifier,9.2,1.73,117.0,0.105,1116
+4572855,boglvr,D025A-25Pt3,Portable Dehumidifier,24.83,1.7,303.0,0.288,1053
+4497482,boglvr,LIBRA-RCS25(Y)-N4-3,Portable Dehumidifier,22.5,1.75,287.0,0.253,1133
+4515093,Bosch,Dry 2000,Portable Dehumidifier,23.0,1.7,276.0,0.267,1035
+4515094,Bosch,Dry 4000,Portable Dehumidifier,35.94,2.01,365.0,0.352,1036
+4512657,Brothers,301090,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4680474,Bufanli,OL22-D076FFN3B1/FE,Portable Dehumidifier,22.0,1.97,267.0,0.22,1213
+4732554,CADPXS,Remois XP70,Portable Dehumidifier,23.0,1.83,268.0,0.248,1082
+4594934,CARRIER CORPORATION,DEHXXCDA1080*,Whole-home Dehumidifier,65.0,2.35,1023.0,0.545,1877
+4594974,CARRIER CORPORATION,DEHXXCDA1100*,Whole-home Dehumidifier,85.0,2.35,2391.0,0.713,3354
+4510204,Comfort Aire,BHD-22B,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4618014,Comfort Aire,BHD-35C,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4515577,Coolworks,TDUDP-22AEN8-BA7,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4515578,Coolworks,TDUDP-50AEN8-BB0,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4515579,Coolworks,TDUDPA-35AEN8-BB0,Portable Dehumidifier,36.18,2.01,382.0,0.355,1077
+4622014,COSTWAY,ES10328US-WH,Portable Dehumidifier,15.5,1.75,191.0,0.175,1094
+3798625,COSTWAY,ES10429US-WH,Portable Dehumidifier,22.66,1.7,779.0,0.263,2965
+4682254,COSTWAY,ES10810US-WH,Portable Dehumidifier,16.0,1.78,199.0,0.177,1123
+4510113,Danby,DDR020BJ2WDB,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4510112,Danby,DDR022BSWDB,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4510114,Danby,DDR050BL3BDB,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4008612,Deciuu,LIBRA-RCS25(Y)-N4-3,Portable Dehumidifier,22.5,1.75,287.0,0.253,1133
+4655854,Deciuu,LIBRA-RCS25(Y)-N4-3(B)-25,Portable Dehumidifier,24.72,1.88,284.0,0.259,1096
+4015854,Deciuu,LIBRA-RCS32(Y)-N4-3,Portable Dehumidifier,32.0,2.13,334.0,0.296,1128
+3994319,Deciuu,LIBRA-RCS32(Y)-N4-3(B),Portable Dehumidifier,32.0,2.07,333.0,0.305,1093
+4478525,DEVERSE,D025H-25Pt3,Portable Dehumidifier,24.93,1.7,886.0,0.289,3066
+4661634,Deye,DYD-A10,Portable Dehumidifier,10.5,1.75,132.0,0.118,1116
+4661614,Deye,DYD-P30,Portable Dehumidifier,25.0,2.03,256.0,0.243,1055
+4528748,DGUAM,V2,Portable Dehumidifier,15.29,1.8,183.0,0.167,1093
+4693554,DGVAM,V2,Portable Dehumidifier,15.29,1.8,183.0,0.167,1093
+4612254,DOGHLY,FDD20-5272V1R5-E,Portable Dehumidifier,16.0,1.85,198.0,0.17,1162
+4612274,DOLLARDASH,FDD20-5272V1R5-E,Portable Dehumidifier,16.0,1.85,198.0,0.17,1162
+4611894,Dr. Prepare,DDH12LA,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4611874,Dr. Prepare,DDH20LF,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4614614,DREAME,CVF39A,Portable Dehumidifier,23.29,1.7,295.0,0.27,1093
+4577080,Dreo,DR-HDH003S,Portable Dehumidifier,22.09,1.75,271.0,0.249,1089
+4577018,Dreo,DR-HDH004S,Portable Dehumidifier,31.71,2.01,335.0,0.311,1077
+4577081,Dreo Home,DR-HDH003S,Portable Dehumidifier,22.09,1.75,271.0,0.249,1089
+4577019,Dreo Home,DR-HDH004S,Portable Dehumidifier,31.71,2.01,335.0,0.311,1077
+4587254,DuraComfort,DH25F,Portable Dehumidifier,24.48,1.75,291.0,0.276,1056
+4587253,DuraComfort,DH25L,Portable Dehumidifier,24.48,1.75,291.0,0.276,1056
+4465040,DuraComfort,DH50PB,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4520359,DuraComfort,DH50PH,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4573308,DuraComfort,DH50PL,Portable Dehumidifier,49.52,2.01,508.0,0.486,1046
+4573310,DuraComfort,DH50PV,Portable Dehumidifier,49.52,2.01,508.0,0.486,1046
+4520358,DuraComfort,DH50PWB,Portable Dehumidifier,49.7,2.01,525.0,0.487,1077
+4520357,DuraComfort,DH50PWM,Portable Dehumidifier,49.7,2.01,525.0,0.487,1077
+4614154,Easykey,AQUA-RCS25 (Y)-N4-3-25,Portable Dehumidifier,24.79,1.88,285.0,0.26,1097
+4511252,ECZWXZ or CPHCPH,OL22-D076FFN3B1/FE,Portable Dehumidifier,22.0,1.95,267.0,0.222,1201
+4731014,EOADG,CSJ155p,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4612294,ERIVESS,FDD20-5272V1R5-E,Portable Dehumidifier,16.0,1.85,198.0,0.17,1162
+4481344,Fehom,AHR1.5D,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4439118,Fehom,JD025L-120,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4005583,Fehom,JD025L-80,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4439116,Folanzy,WTE120P-035T,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4005592,Folanzy,WTE80P-025T,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4511188,For living,143-0082-4,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4512616,For living,FADA50R5BCWT,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4512615,For living,FDA35CBWCM,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4512359,fridgemaster,FMDH35KX,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4510201,fridgemaster,FMDH50PJX,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4479456,Friedrich,D35C1A,Portable Dehumidifier,36.53,2.01,378.0,0.358,1055
+4497023,Frigidaire,FHDD2233Y1,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+3845105,Frigidaire,FHDD2234W1,Portable Dehumidifier,22.57,1.7,283.0,0.262,1082
+4481104,Frigidaire,FHDD3534Y1,Portable Dehumidifier,35.85,2.01,379.0,0.352,1078
+4497025,Frigidaire,FHDD5033Y1,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4481105,Frigidaire,FHDD5034Y1,Portable Dehumidifier,49.71,2.01,521.0,0.487,1069
+4497024,Frigidaire,FHDP5033Y1,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4520707,GARVEE,G-AD22PT,Portable Dehumidifier,22.91,1.7,268.0,0.266,1009
+4520708,GARVEE,G-AD35PT,Portable Dehumidifier,36.9,2.01,369.0,0.362,1020
+4520709,GARVEE,G-AD50PT,Portable Dehumidifier,49.67,2.01,504.0,0.487,1035
+4614574,GARVEE,SAYRAM-RCS25(Y)-N4-3-25,Portable Dehumidifier,24.8,1.85,288.0,0.264,1090
+4614594,GARVEE,SAYRAM-RCS32(Y)-N4-3,Portable Dehumidifier,33.13,2.09,342.0,0.312,1095
+4005672,Gasbye,DryPrime-35-BP,Portable Dehumidifier,36.53,2.01,378.0,0.358,1055
+4520705,Gasbye,DryPrime-50-B,Portable Dehumidifier,49.7,2.01,525.0,0.487,1077
+4520706,Gasbye,DryPrime-50-W,Portable Dehumidifier,49.7,2.01,525.0,0.487,1077
+4515188,GE,ADSE25W**#,Portable Dehumidifier,24.71,1.7,305.0,0.286,1065
+4515189,GE,ADSE35W**#,Portable Dehumidifier,35.34,2.01,355.0,0.347,1024
+4515187,GE,ADSE50X**#,Portable Dehumidifier,49.64,2.01,519.0,0.487,1066
+4731894,GE Appliances,ADSE25B**#,Portable Dehumidifier,24.71,1.7,287.0,0.286,1002
+4731914,GE Appliances,ADSE25W**#,Portable Dehumidifier,24.71,1.7,287.0,0.286,1002
+4731934,GE Appliances,ADSE35B**#,Portable Dehumidifier,35.34,2.01,367.0,0.347,1059
+4731954,GE Appliances,ADSE35W**#,Portable Dehumidifier,35.34,2.01,367.0,0.347,1059
+4731994,GE Appliances,ADSE50P**#,Portable Dehumidifier,49.64,2.01,528.0,0.487,1085
+4731974,GE Appliances,ADSE50W**#,Portable Dehumidifier,49.64,2.01,528.0,0.487,1085
+4618374,Glowells,PD120A,Portable Dehumidifier,35.0,2.01,379.0,0.343,1104
+4439179,Glowells,PD12A,Portable Dehumidifier,16.11,1.81,192.0,0.175,1095
+4675294,Glowells,PD12A,Portable Dehumidifier,19.0,1.75,225.0,0.214,1052
+4586642,Glowells,PD82A,Portable Dehumidifier,23.0,1.75,276.0,0.259,1066
+4740854,GOOVI,D025A-25Pt3,Portable Dehumidifier,24.83,1.7,303.0,0.288,1053
+4614174,Greenlite,GL-DEH50R32,Portable Dehumidifier,49.95,2.04,529.0,0.483,1096
+4012673,GRIDR,D026B-50Pt3M-P,Portable Dehumidifier,49.47,2.01,507.0,0.485,1045
+4740894,HAOYUNDUO,D025A-25Pt3,Portable Dehumidifier,24.83,1.7,303.0,0.288,1053
+4689234,HBN,PD21MB-20,Portable Dehumidifier,16.0,1.85,182.0,0.17,1068
+4594914,Healthy Climate,HCWHD#-080,Whole-home Dehumidifier,65.0,2.35,1023.0,0.545,1877
+4594954,Healthy Climate,HCWHD#-100,Whole-home Dehumidifier,85.0,2.35,2391.0,0.713,3354
+4594994,Healthy Climate,HCWHD#-130,Whole-home Dehumidifier,105.0,2.35,2808.0,0.881,3189
+4519599,Hisense,ADH25K26,Portable Dehumidifier,24.89,1.7,314.0,0.289,1088
+4519598,Hisense,ADH35K26,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4519596,Hisense,ADH50K26,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4519597,Hisense,ADH50KP26,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4519595,Hisense,ALDH50KP26,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4514577,Hisense,AZHD50,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4514460,Hisense,AZHDTL50P,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4729554,Hisense,DH-50KP1RJUE61,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4016309,Hisense,DH2523KX,Portable Dehumidifier,24.82,1.7,315.0,0.288,1095
+4499031,Hisense,DH2526K1W,Portable Dehumidifier,24.89,1.7,314.0,0.289,1088
+4512360,Hisense,DH3523KX,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4512364,Hisense,DH3523MEW,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4510198,Hisense,DH3526K1W,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4514017,Hisense,DH5023KXP,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4514018,Hisense,DH5025KXW,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4497032,Hisense,DH5026K1W,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4497031,Hisense,DH5026KP1G,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4510200,Hisense,DHMA3526,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4510203,Hisense,DHMA5026,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4510202,Hisense,DHPA5026,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4510199,Hisense,HD3526,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4514463,Hisense,HD5026TLP,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4514459,Hisense,LDH5026KP1W,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4514573,Hisense,OSD2526,Portable Dehumidifier,24.89,1.7,314.0,0.289,1088
+4514574,Hisense,OSD3526,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4514575,Hisense,OSD5026,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4514576,Hisense,OSD5026P,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4519350,Hisense,TLDH5026PW,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4729514,Hisense,WHD3527,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4729534,Hisense,WHD5027P,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+3892972,hOmeLabs,HME0088,Portable Dehumidifier,24.48,1.75,291.0,0.276,1056
+4731834,hOmeLabs,HME0088,Portable Dehumidifier,24.72,1.7,299.0,0.287,1043
+3892973,hOmeLabs,HME0089,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4731854,hOmeLabs,HME0089,Portable Dehumidifier,35.46,2.01,376.0,0.348,1081
+4731874,hOmeLabs,HME1004,Portable Dehumidifier,49.68,2.01,525.0,0.487,1078
+4572939,Honeywell,TPFIT25AWK,Portable Dehumidifier,24.48,1.75,291.0,0.276,1056
+4572940,Honeywell,TPFIT25WK,Portable Dehumidifier,24.48,1.75,291.0,0.276,1056
+4572942,Honeywell,TPFIT32AWK,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4572941,Honeywell,TPFIT32WK,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4572936,Honeywell,TPFIT50APWK,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4572935,Honeywell,TPFIT50AWK,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4572937,Honeywell,TPFIT50PWK,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4572938,Honeywell,TPFIT50WK,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4576903,Honeywell Home,DHM065R4000/U,Whole-home Dehumidifier,52.09,2.23,503.0,0.46,1093
+4576917,Honeywell Home,DHM065R4000/U,Whole-home Dehumidifier,52.09,2.23,503.0,0.46,1093
+4576904,Honeywell Home,DHM090R4000,Whole-home Dehumidifier,64.17,2.22,556.0,0.57,976
+4576918,Honeywell Home,DHM090R4000,Whole-home Dehumidifier,64.17,2.22,556.0,0.57,976
+4576905,Honeywell Home,DHM120R4000/U,Whole-home Dehumidifier,94.33,2.22,556.0,0.837,664
+4576919,Honeywell Home,DHM120R4000/U,Whole-home Dehumidifier,94.33,2.22,556.0,0.837,664
+4639174,HUMILABS,OL12-D023F,Portable Dehumidifier,9.0,1.92,110.0,0.092,1191
+4639175,HUMILABS,OL20-D068Q,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4639176,HUMILABS,OL22-D076K,Portable Dehumidifier,22.0,1.95,267.0,0.222,1201
+4710974,Humsure,FDD20-5270ZV1R5-E,Portable Dehumidifier,16.0,1.78,199.0,0.177,1123
+4709354,INNOVATIVE,IW-25-6,Portable Dehumidifier,24.01,1.9,272.0,0.249,1092
+4481030,Insignia,NS-DH35WH7,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4481029,Insignia,NS-DH35WH7-C,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4481028,Insignia,NS-DH50WH7,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4481027,Insignia,NS-DH50WH7-C,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4478531,Jack&Rose,DH02,Portable Dehumidifier,16.1,1.9,182.0,0.167,1090
+4005581,JHS,D025B-25Pt3,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4515878,KeepGlad,FDD20-5270ZV1R5-E,Portable Dehumidifier,16.0,1.78,195.0,0.177,1101
+4714838,KEGIAN,KE-HY9DE003,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4714839,KEGIAN,KE-HY9DE003-W,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4481342,KESNOS,AKE1.5D,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4429398,KESNOS,CTH30B,Portable Dehumidifier,9.2,1.7,117.0,0.107,1097
+4429399,KESNOS,CTH30E,Portable Dehumidifier,9.2,1.7,117.0,0.107,1097
+4439123,KESNOS,JD025N-120,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4005584,KESNOS,JD025N-80,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4513859,Keystone,KSTAD224F,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4513858,Keystone,KSTAD354G,Portable Dehumidifier,36.71,2.01,388.0,0.36,1078
+4513857,Keystone,KSTAD504G,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4513856,Keystone,KSTAD506PG,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4675017,Kinetheme,KT1415DH50WT,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4622034,KNKA,PD30MA-20,Portable Dehumidifier,18.5,1.7,230.0,0.214,1072
+4657054,KNKA PRO,PD30MA-20,Portable Dehumidifier,18.5,1.7,230.0,0.214,1072
+4682794,LEVOIT,LDH-H251S-WUS,Portable Dehumidifier,24.54,1.88,281.0,0.257,1092
+4586593,LG,DT251BWR0,Portable Dehumidifier,24.99,1.71,308.0,0.288,1069
+4613614,LG,DT351BWR0,Portable Dehumidifier,35.3,2.01,374.0,0.346,1081
+4572921,LG,DT501BKR0,Portable Dehumidifier,49.81,2.01,524.0,0.488,1073
+4572757,Ludatido,FDD20-527BZV1R5-E,Portable Dehumidifier,16.0,1.78,199.0,0.177,1123
+4576893,Ludatido,FDD20-527BZV1R5-E,Portable Dehumidifier,16.0,1.78,199.0,0.177,1123
+4529253,Ludatido,PD10C2-25,Portable Dehumidifier,1.91,1.91,264.0,0.02,13395
+4675014,MANASTIN,OL16-D068FFN2B1/FE,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4675015,MANASTIN,T-DH26-1415-50WT,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4586106,MegaLight,PD-HPC750-WT,Portable Dehumidifier,49.43,2.2,472.0,0.443,1066
+4572929,MegaLight,PD-MPC720-WT,Portable Dehumidifier,24.84,1.85,283.0,0.265,1069
+4512369,Midea,MAD20S1QWT,Portable Dehumidifier,20.16,1.7,249.0,0.234,1065
+4512373,Midea,MAD22C1AWS,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4510309,Midea,MAD22C3WMT,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4510308,Midea,MAD22S1AWWT,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4514016,Midea,MAD22S1BWWT,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4517375,Midea,MAD22S1CWWT,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4745014,Midea,MAD22S1DWWT,Portable Dehumidifier,22.27,1.7,275.0,0.258,1065
+4510310,Midea,MAD22S1WWT,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4512374,Midea,MAD35C1AWS-A,Portable Dehumidifier,36.71,2.01,388.0,0.36,1078
+4745074,Midea,MAD35C1TWS-A,Portable Dehumidifier,35.0,2.01,362.0,0.343,1055
+4514015,Midea,MAD35S1BWWT,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4517374,Midea,MAD35S1CWWT,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4745034,Midea,MAD35S1DWWT,Portable Dehumidifier,35.5,2.01,368.0,0.348,1057
+4511187,Midea,MAD35S1QGR-A,Portable Dehumidifier,35.82,2.01,378.0,0.351,1076
+4512370,Midea,MAD35S1QWT-A,Portable Dehumidifier,35.82,2.01,378.0,0.351,1076
+4698474,Midea,MAD35W1QWT-A,Portable Dehumidifier,35.82,2.01,378.0,0.351,1076
+4512375,Midea,MAD50C1AWS-A,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4745114,Midea,MAD50C1TWS-A,Portable Dehumidifier,49.96,2.01,523.0,0.49,1068
+4512376,Midea,MAD50P1AWS-A,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4745094,Midea,MAD50P1TWS-A,Portable Dehumidifier,49.96,2.01,530.0,0.49,1082
+4718314,Midea,MAD50PE1AWT-B,Portable Dehumidifier,49.95,2.01,525.0,0.49,1072
+4511237,Midea,MAD50PE1QWT-B,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4509976,Midea,MAD50PE1QWT-S,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4591181,Midea,MAD50PS1AWT-S,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4509977,Midea,MAD50PS1BQGR,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4514014,Midea,MAD50PS1BWBL,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4511299,Midea,MAD50PS1BWT-C,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4517373,Midea,MAD50PS1CWBL,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4745054,Midea,MAD50PS1DWBL,Portable Dehumidifier,49.95,2.01,525.0,0.49,1072
+4512371,Midea,MAD50PS1QWT-A,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4727614,Midea,MAD50PS1TWT-C,Portable Dehumidifier,49.96,2.01,530.0,0.49,1082
+4698494,Midea,MAD50PW1QWT-A,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4518682,Midea,MAD50S1OWWCM,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4512372,Midea,MAD50S1QWT-A,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4698514,Midea,MAD50W1QWT-A,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4515258,Midea,MC20MSWBA3RCM,Portable Dehumidifier,20.16,1.7,249.0,0.234,1065
+4518591,Midea,MC35MSKBA3RCM,Portable Dehumidifier,35.82,2.01,378.0,0.351,1076
+4518589,Midea,MDA22C4BWWCM,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4518590,Midea,MDA50C4AWWCM,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4478489,Midea,MDUDA-22AEN8-BA7,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4478488,Midea,MDUDA-22AEN8-BA7N,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4437363,Midea,MDUDA-25AEN8-BB0F,Portable Dehumidifier,26.87,2.01,283.0,0.263,1074
+4717574,Midea,MDUDA-25AEN8-BB0F-J,Portable Dehumidifier,26.3,2.01,271.0,0.258,1051
+4437364,Midea,MDUDA-35AEN8-BB0F,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4717554,Midea,MDUDA-35AEN8-BB0F-J,Portable Dehumidifier,35.5,2.01,368.0,0.348,1057
+4717534,Midea,MDUDA-40AEN8-BB0,Portable Dehumidifier,40.76,2.01,429.0,0.4,1073
+4437365,Midea,MDUDA-50AEN8-BB0BF,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4437366,Midea,MDUDA-50AEN8-BB0F,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4478487,Midea,MDUDMA-20AEN8-BA7,Portable Dehumidifier,20.16,1.7,249.0,0.234,1065
+4439454,Midea,MDUDMB-35AEN8-BB0F,Portable Dehumidifier,35.82,2.01,378.0,0.351,1076
+4439455,Midea,MDUDMB-50AEN8-BB0BF,Portable Dehumidifier,49.67,2.01,515.0,0.487,1057
+4439456,Midea,MDUDMB-50AEN8-BB0F,Portable Dehumidifier,49.67,2.08,515.0,0.471,1094
+4478486,Midea,MDUDP-22AEN8-BA7,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4437378,Midea,MDUDP-35AEN8-BB0,Portable Dehumidifier,36.71,2.01,388.0,0.36,1078
+4437379,Midea,MDUDP-40AEN8-BB0,Portable Dehumidifier,41.79,2.01,430.0,0.41,1049
+4437381,Midea,MDUDP-50AEN8-BB0,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4437380,Midea,MDUDP-50AEN8-BB0B,Portable Dehumidifier,49.74,2.01,518.0,0.488,1062
+4437382,Midea,MDUDPA-35AEN8-BB0,Portable Dehumidifier,36.18,2.01,382.0,0.355,1077
+4718354,Midea,MDUDT-22AEN8-BA7F,Portable Dehumidifier,22.92,1.7,284.0,0.266,1069
+4717514,Midea,MDUDT-35AEN8-BB0F,Portable Dehumidifier,35.0,2.01,362.0,0.343,1055
+4711294,Midea,MDUDT-50AEN8-BB0BF,Portable Dehumidifier,49.96,2.01,530.0,0.49,1082
+4711314,Midea,MDUDT-50AEN8-BB0F,Portable Dehumidifier,49.96,2.01,523.0,0.49,1068
+4708694,MIONJO,V2,Portable Dehumidifier,15.29,1.8,183.0,0.167,1093
+4613694,MIONJO,V3,Portable Dehumidifier,16.13,1.77,196.0,0.18,1091
+4616314,MOISWELL,Admiral W160,Whole-home Dehumidifier,65.0,2.25,628.0,0.569,1103
+4616334,MOISWELL,Admiral WP160,Whole-home Dehumidifier,65.0,2.25,628.0,0.569,1103
+4676554,MOISWELL,Aegis H110,Portable Dehumidifier,38.0,2.01,374.0,0.373,1004
+4621974,MOISWELL,Aegis H150,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4676574,MOISWELL,Aegis HP110,Portable Dehumidifier,38.0,2.01,374.0,0.373,1004
+4621994,MOISWELL,Aegis HP150,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4520481,MOISWELL,Defender H150,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4520480,MOISWELL,Defender HP150,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4520477,MOISWELL,Defender M145,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4520479,MOISWELL,Defender M70,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4570165,MOISWELL,Defender M7R,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4570161,MOISWELL,Defender ME-7,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4570162,MOISWELL,Defender ME-7S,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4520476,MOISWELL,Defender MP145,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4520478,MOISWELL,Defender MP70,Portable Dehumidifier,49.83,2.02,530.0,0.486,1090
+4570166,MOISWELL,Defender MS7R,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4570163,MOISWELL,Defender S60,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4570167,MOISWELL,Defender S60R,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4570164,MOISWELL,Defender SP60,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4570168,MOISWELL,Defender SP60R,Portable Dehumidifier,24.43,1.84,285.0,0.262,1089
+4616354,MOISWELL,Director W160,Whole-home Dehumidifier,65.0,2.25,628.0,0.569,1103
+4616374,MOISWELL,Director WP160,Whole-home Dehumidifier,65.0,2.25,628.0,0.569,1103
+4616394,MOISWELL,Marshal WD160,Whole-home Dehumidifier,65.0,2.25,628.0,0.569,1103
+4616414,MOISWELL,Marshal WP160,Whole-home Dehumidifier,65.0,2.25,628.0,0.569,1103
+4514461,Mora,MNDH50TP,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4714834,Mountman,MM-HY9DE003,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4714835,Mountman,MM-HY9DE003-W,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4512643,Multistar,MDHP5079US*,Portable Dehumidifier,49.48,2.01,500.0,0.485,1031
+4675020,Nepsam,NS1415DH50WT,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4000204,Newair,NDH035WH00,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4000203,Newair,NDH050WH00,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4510324,Noma,043-0755-2,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4510321,Noma,043-8818-6,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4510323,Noma,043-8849-2,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4727534,Noma,143-1387-4,Portable Dehumidifier,22.92,1.7,284.0,0.266,1069
+4727554,Noma,143-1389-0,Portable Dehumidifier,49.96,2.01,523.0,0.49,1068
+4510322,Noma iQ,043-8820-8,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4510320,Noma iQ,043-8847-6,Portable Dehumidifier,35.32,2.01,363.0,0.346,1048
+4612895,Nypeak,D076A,Portable Dehumidifier,22.0,1.95,267.0,0.222,1201
+4005670,OGACFO,YOLFHM079WH,Portable Dehumidifier,15.84,1.76,194.0,0.177,1094
+4511204,OMNI MAX,OD22MTWBA1RCM,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4515939,OMNI MAX,ODA22M1WGAHW,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4515938,OMNI MAX,ODA35M3WGAHW,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4515937,OMNI MAX,ODA50M3WGAHW,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4740874,ONSON,D025A-25Pt3,Portable Dehumidifier,24.83,1.7,303.0,0.288,1053
+4675018,Patiosunny,PS1415DH50WT,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+3892712,pauvoern,ZY24P-01A,Portable Dehumidifier,23.89,1.73,297.0,0.272,1091
+4509978,PELONIS,PAD22C1DWT,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4511238,PELONIS,PAD22C1DWTS,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4511239,PELONIS,PAD35C1DWTS,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4727494,PELONIS,PAD35C1EWTS,Portable Dehumidifier,35.5,2.01,368.0,0.348,1057
+4511240,PELONIS,PAD40C1AWTS,Portable Dehumidifier,41.79,2.01,430.0,0.41,1049
+4727514,PELONIS,PAD40C1DWTS,Portable Dehumidifier,40.76,2.01,429.0,0.4,1073
+4511241,PELONIS,PAD50P1ABLS,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4510299,Perfect aire,3PFD22,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4497347,Perfect aire,4PFD35,Portable Dehumidifier,36.18,2.01,382.0,0.355,1077
+4497345,Perfect aire,4PFD50,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4497346,Perfect aire,4PFDP50,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4662614,PRIKOD,DH-70SI,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662634,PRIKOD,DH-70SII,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662654,PRIKOD,DH-70SIII,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662674,PRIKOD,DH-70SIV,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662514,PRIKOD,DH-70SPI,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662534,PRIKOD,DH-70SPII,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662554,PRIKOD,DH-70SPIII,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662574,PRIKOD,DH-70SPIV,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662594,PRIKOD,DH-70SPV,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4662694,PRIKOD,DH-70SV,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4512773,Quilo,QLDAD50PWK,Portable Dehumidifier,49.67,2.01,504.0,0.487,1035
+4512772,Quilo,QLDAD50WK,Portable Dehumidifier,49.67,2.01,504.0,0.487,1035
+4512361,RONA,DH2526RPB,Portable Dehumidifier,24.82,1.7,315.0,0.288,1095
+4511301,RONA,DH5026RPB,Portable Dehumidifier,49.95,2.01,526.0,0.49,1074
+4439114,SAHAUHY,WTE120A-035T,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4439115,SAHAUHY,WTE120P-035P,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4005590,SAHAUHY,WTE80A-025T,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4006002,Santa Fe,4046180,Whole-home Dehumidifier,172.13,3.12,1188.0,1.087,1093
+4510404,Santa Fe,4047100,Whole-home Dehumidifier,85.62,2.45,419.0,0.689,608
+4510405,Santa Fe,4047200,Whole-home Dehumidifier,102.69,2.63,565.0,0.77,734
+4429193,Santa Fe,4047300,Whole-home Dehumidifier,127.51,3.26,842.0,0.771,1092
+4511189,Seasons,SD22CA1,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4511185,Seasons,SD35CB1,Portable Dehumidifier,36.18,2.01,382.0,0.355,1077
+4511186,Seasons,SD50CP1,Portable Dehumidifier,49.74,2.01,525.0,0.488,1076
+4509997,Senville,SENDH-22AEN1X,Portable Dehumidifier,22.31,1.7,278.0,0.259,1075
+4514180,Shinco,YDZ-12P/3,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4612314,STOPSAD,FDD20-5272V1R5-E,Portable Dehumidifier,16.0,1.85,198.0,0.17,1162
+4012669,TABYIK,D025F-25Pt3M-P,Portable Dehumidifier,24.75,1.85,277.0,0.264,1051
+3994431,TCL,H25D44W,Portable Dehumidifier,24.48,1.7,291.0,0.284,1025
+3994433,TCL,H32D44W,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+3994427,TCL,H50D44W,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+3994429,TCL,H50D46W,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4515174,TCL,T25DC3S,Portable Dehumidifier,24.48,1.7,291.0,0.284,1025
+4615074,TCL,T25DC9R,Portable Dehumidifier,24.84,1.85,283.0,0.265,1069
+4515175,TCL,T32DC3S,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4615054,TCL,T32DC9R,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4515178,TCL,T50DC3S,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4515177,TCL,T50DC3SP,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4614874,TCL,T50DC9R,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4614854,TCL,T50DC9SPB,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+3994432,TCL,W25D93,Portable Dehumidifier,24.48,1.7,291.0,0.284,1025
+3994434,TCL,W32D93,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+3994430,TCL,W50D9P3,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+3994428,TCL,W50D9P3-B,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4740934,Teendow,D025A-25Pt3,Portable Dehumidifier,24.83,1.7,303.0,0.288,1053
+4675016,TEHANLD,TH1415DH50WT,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4612894,UIDYGGD or FYHXZYB,OL22-D076FFN3B1/FE,Portable Dehumidifier,22.0,1.95,267.0,0.222,1201
+4478493,Ukoke,UDH0125,Portable Dehumidifier,9.0,1.92,105.0,0.092,1137
+4615094,upstreman,UPDEH-80A,Portable Dehumidifier,24.01,1.76,295.0,0.269,1097
+4675019,UrbanSync,US1415DH50WT,Portable Dehumidifier,16.0,1.89,181.0,0.167,1085
+4714836,Uthfy,HY9DE003,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4714837,Uthfy,HY9DE003-W,Portable Dehumidifier,9.0,1.93,105.0,0.092,1142
+4481295,Vellgoo,TAURUS PRO-RCS50(Y)-N4-3-25,Portable Dehumidifier,45.0,2.24,444.0,0.396,1121
+4008611,Vellgoo,TAURUS-RCS25(Y)-N4-3,Portable Dehumidifier,22.5,1.75,287.0,0.253,1133
+3994317,Vellgoo,TAURUS-RCS25(Y)-N4-3-25,Portable Dehumidifier,24.5,1.87,286.0,0.258,1108
+3629581,Vellgoo,TAURUS-RCS32(Y)-N4-3,Portable Dehumidifier,32.0,2.09,335.0,0.302,1110
+3629580,Vellgoo,TAURUS-RCS32(Y)-N4-3(B),Portable Dehumidifier,32.0,2.09,335.0,0.302,1110
+4497027,Vissani,VAD25S1AWTS,Portable Dehumidifier,26.87,2.01,283.0,0.263,1074
+4509995,Vissani,VAD25S1BWTS,Portable Dehumidifier,26.87,2.01,283.0,0.263,1074
+4497028,Vissani,VAD35S1AWTS,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4509994,Vissani,VAD35S1BWTS,Portable Dehumidifier,36.39,2.01,383.0,0.357,1073
+4497029,Vissani,VAD50PS1AWTS,Portable Dehumidifier,49.95,2.01,520.0,0.49,1062
+4509993,Vissani,VAD50PS1BWTS,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4497030,Vissani,VAD50S1AWTS,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4509992,Vissani,VAD50S1BWTS,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4510219,Vissani,VADA22A4HWT,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4570006,Vissani,VADA22A5HWT,Portable Dehumidifier,22.27,1.7,276.0,0.258,1069
+4570008,Vissani,VADA50A5HWT,Portable Dehumidifier,49.95,2.01,512.0,0.49,1045
+4570007,Vissani,VADA50P5HWT,Portable Dehumidifier,49.95,2.01,519.0,0.49,1060
+4514462,Vissani,VDHTL50P,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4743034,Vissani,VDHTL50PC,Portable Dehumidifier,49.89,2.01,526.0,0.489,1075
+4481341,Waykar,AFD1.5D,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4479624,Waykar,CHWA120A,Portable Dehumidifier,36.9,2.01,369.0,0.362,1020
+4479623,Waykar,CHWA120B,Portable Dehumidifier,35.2,2.01,360.0,0.345,1043
+4479626,Waykar,CHWA150A,Portable Dehumidifier,49.67,2.01,504.0,0.487,1035
+4479625,Waykar,CHWA150B,Portable Dehumidifier,49.52,2.01,499.0,0.486,1028
+4479627,Waykar,CHWA150PA,Portable Dehumidifier,49.67,2.01,504.0,0.487,1035
+4479628,Waykar,CHWA150PB,Portable Dehumidifier,49.52,2.01,499.0,0.486,1028
+4479622,Waykar,CHWA80A,Portable Dehumidifier,24.91,1.9,260.0,0.258,1006
+4479621,Waykar,CHWA80B,Portable Dehumidifier,24.91,1.9,260.0,0.258,1006
+4745254,Waykar,CPG130A,Portable Dehumidifier,50.0,2.01,506.0,0.49,1032
+4591190,Waykar,CTH120A,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4005791,Waykar,CTH120B,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4591184,Waykar,CTH120D,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4591189,Waykar,CTH150A,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4005790,Waykar,CTH150B,Portable Dehumidifier,49.43,2.2,471.0,0.443,1064
+4591186,Waykar,CTH150D,Portable Dehumidifier,49.43,2.2,471.0,0.443,1064
+4591188,Waykar,CTH150PA,Portable Dehumidifier,49.66,2.01,516.0,0.487,1060
+4005789,Waykar,CTH150PB,Portable Dehumidifier,49.43,2.2,471.0,0.443,1064
+4591187,Waykar,CTH150PD,Portable Dehumidifier,49.43,2.2,471.0,0.443,1064
+4429397,Waykar,CTH30A,Portable Dehumidifier,9.2,1.7,117.0,0.107,1097
+4429400,Waykar,CTH30D,Portable Dehumidifier,9.2,1.7,117.0,0.107,1097
+4591185,Waykar,CTH80A,Portable Dehumidifier,24.48,1.75,291.0,0.276,1056
+4005792,Waykar,CTH80B,Portable Dehumidifier,24.84,1.85,283.0,0.265,1069
+4591182,Waykar,CTH80D,Portable Dehumidifier,24.84,1.85,283.0,0.265,1069
+4439117,Waykar,JD025CE-120,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4005582,Waykar,JD025CE-80,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4511315,Waykar,PD160B,Portable Dehumidifier,9.81,1.73,122.0,0.112,1092
+4511316,Waykar,PD160B-A,Portable Dehumidifier,9.81,1.73,122.0,0.112,1092
+4511317,Waykar,PD160B-B,Portable Dehumidifier,9.81,1.73,122.0,0.112,1092
+4511318,Waykar,PD160B-G,Portable Dehumidifier,9.81,1.73,122.0,0.112,1092
+4511319,Waykar,PD160B-PRO,Portable Dehumidifier,10.16,1.91,144.0,0.105,1374
+4511320,Waykar,PD160B-PRO-A,Portable Dehumidifier,10.16,1.91,144.0,0.105,1374
+4511321,Waykar,PD160B-PRO-B,Portable Dehumidifier,10.16,1.91,144.0,0.105,1374
+4511322,Waykar,PD160B-PRO-G,Portable Dehumidifier,10.16,1.91,144.0,0.105,1374
+4711214,Waykar,TDW80A,Portable Dehumidifier,24.79,1.88,285.0,0.26,1097
+4711234,Waykar,TDW80B,Portable Dehumidifier,24.66,1.85,287.0,0.263,1092
+4518223,"waykar, KESNOS, YAUFEY, Fehom",YDA-32A,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4518224,"waykar, KESNOS, YAUFEY, Fehom",YDA-32B,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4510160,"waykar, KESNOS, YAUFEY, Fehom",YDY-150,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510161,"waykar, KESNOS, YAUFEY, Fehom",YDY-150PM,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4518218,"waykar, KESNOS, YAUFEY, Fehom",YDY-32A,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4518219,"waykar, KESNOS, YAUFEY, Fehom",YDY-32B,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4510158,"waykar, KESNOS, YAUFEY, Fehom",YDZ-150,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510159,"waykar, KESNOS, YAUFEY, Fehom",YDZ-150PM,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4518220,"waykar, KESNOS, YAUFEY, Fehom",YDZ-32A,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4518221,"waykar, KESNOS, YAUFEY, Fehom",YDZ-32B,Portable Dehumidifier,12.0,1.89,137.0,0.125,1095
+4510172,Waykar; KESNOS; YAUFEY; Fehom,YDA-120,Portable Dehumidifier,35.0,2.02,382.0,0.341,1119
+4510166,Waykar; KESNOS; YAUFEY; Fehom,YDA-150,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510167,Waykar; KESNOS; YAUFEY; Fehom,YDA-150PM,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510157,Waykar; KESNOS; YAUFEY; Fehom,YDA-80,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4510170,Waykar; KESNOS; YAUFEY; Fehom,YDG-120,Portable Dehumidifier,35.0,2.02,382.0,0.341,1119
+4510162,Waykar; KESNOS; YAUFEY; Fehom,YDG-150,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510163,Waykar; KESNOS; YAUFEY; Fehom,YDG-150PM,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510155,Waykar; KESNOS; YAUFEY; Fehom,YDG-80,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4510171,Waykar; KESNOS; YAUFEY; Fehom,YDW-120,Portable Dehumidifier,35.0,2.02,382.0,0.341,1119
+4510164,Waykar; KESNOS; YAUFEY; Fehom,YDW-150,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510165,Waykar; KESNOS; YAUFEY; Fehom,YDW-150PM,Portable Dehumidifier,50.0,2.02,522.0,0.488,1070
+4510156,Waykar; KESNOS; YAUFEY; Fehom,YDW-80,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4510169,Waykar; KESNOS; YAUFEY; Fehom,YDY-120,Portable Dehumidifier,35.0,2.02,382.0,0.341,1119
+4510154,Waykar; KESNOS; YAUFEY; Fehom,YDY-80,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4510168,Waykar; KESNOS; YAUFEY; Fehom,YDZ-120,Portable Dehumidifier,35.0,2.02,382.0,0.341,1119
+4510153,Waykar; KESNOS; YAUFEY; Fehom,YDZ-80,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4437438,Wellsle,PD21MA,Portable Dehumidifier,16.0,1.9,181.0,0.166,1091
+4021638,Wellsle,YDL12P,Portable Dehumidifier,12.0,1.85,413.0,0.128,3231
+4021635,Wellsle,YDL24P,Portable Dehumidifier,25.0,2.01,791.0,0.245,3227
+4499035,Whirlpool,WHAD251AW,Portable Dehumidifier,24.84,1.85,283.0,0.265,1069
+4499034,Whirlpool,WHAD321AW,Portable Dehumidifier,32.46,2.01,343.0,0.318,1078
+4499033,Whirlpool,WHHD501AW,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4499032,Whirlpool,WHHD501PAW,Portable Dehumidifier,50.0,2.01,530.0,0.49,1081
+4612334,WINFIRE,FDD20-5272V1R5-E,Portable Dehumidifier,16.0,1.85,198.0,0.17,1162
+4740834,WoEleLigt,D025A-25Pt3,Portable Dehumidifier,24.83,1.7,303.0,0.288,1053
+4481343,YAUFEY,AYD1.5D,Portable Dehumidifier,24.0,1.79,290.0,0.264,1097
+4439125,YAUFEY,JD025Q-120,Portable Dehumidifier,35.78,2.01,375.0,0.351,1069
+4005588,YAUFEY,JD025Q-80,Portable Dehumidifier,24.93,1.7,299.0,0.289,1035
+4497608,"Yoau, Shinco, UHOME",SDZ1-80P,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497606,"Yoau, Shinco, UHOME",YDA-24P/S6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497605,"Yoau, Shinco, UHOME",YDZ-24P/S6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497593,"Yoau, Shinco, UHOME",YDZ-50P/S6,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497592,"Yoau, Shinco, UHOME",YDZ-50P/S6P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497607,"Yoau, Shinco, UHOME",YDZ1-24P/6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497622,Yoau; Shinco; UHOME,SDZ1-120P,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497597,Yoau; Shinco; UHOME,SDZ1-150P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497599,Yoau; Shinco; UHOME,SDZ1-150P/P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497623,Yoau; Shinco; UHOME,UDZ1-120P,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497600,Yoau; Shinco; UHOME,UDZ1-150P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497601,Yoau; Shinco; UHOME,UDZ1-150P/P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497609,Yoau; Shinco; UHOME,UDZ1-80P,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497614,Yoau; Shinco; UHOME,YDA-25P/S6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497620,Yoau; Shinco; UHOME,YDA-35P/S6,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497595,Yoau; Shinco; UHOME,YDA-50P/S6,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497594,Yoau; Shinco; UHOME,YDA-50P/S6P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497612,Yoau; Shinco; UHOME,YDL-24P/6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497618,Yoau; Shinco; UHOME,YDL-25P/6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497610,Yoau; Shinco; UHOME,YDN-24P/6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497616,Yoau; Shinco; UHOME,YDN-25P/6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497624,Yoau; Shinco; UHOME,YDN-35P/6,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497604,Yoau; Shinco; UHOME,YDN-50P/6,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497603,Yoau; Shinco; UHOME,YDN-50P/6P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497611,Yoau; Shinco; UHOME,YDN1-24P/S6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497617,Yoau; Shinco; UHOME,YDN1-25P/S6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497625,Yoau; Shinco; UHOME,YDN1-35P/S6,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497613,Yoau; Shinco; UHOME,YDZ-25P/S6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497619,Yoau; Shinco; UHOME,YDZ-35P/S6,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497615,Yoau; Shinco; UHOME,YDZ1-25P/6,Portable Dehumidifier,24.0,1.76,282.0,0.269,1049
+4497621,Yoau; Shinco; UHOME,YDZ1-35P/6,Portable Dehumidifier,35.0,2.02,340.0,0.341,996
+4497602,Yoau; Shinco; UHOME,YDZ1-50P/6,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4497596,Yoau; Shinco; UHOME,YDZ1-50P/6P,Portable Dehumidifier,50.0,2.02,475.0,0.488,974
+4623714,ZAFRO,D026W-50Pt3M,Portable Dehumidifier,49.86,2.2,504.0,0.447,1128
