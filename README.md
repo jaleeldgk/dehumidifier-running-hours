@@ -78,4 +78,4 @@ You're welcome to use the chart or table with a link back to this page. The orig
 
 ---
 
-Published by [Crawl Space Math](https://crawlspacemath.com/), a free site of calculators for damp crawl spaces. We use AI tools for research and drafting, and check each number against its source. [How we work](https://crawlspacemath.com/about/).
+Published by [Crawl Space Math](https://crawlspacemath.com/), a free site of calculators for damp crawl spaces. We check each number against its source. [How we work](https://crawlspacemath.com/about/).
